@@ -4,6 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>纸影怪盗团 · 3D 立体书</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <style>
   :root{
     --red:#d40000;
@@ -143,6 +144,13 @@
     .brand .mask{width:38px;height:27px}
     .pills{right:12px;top:12px;gap:5px}
     .pill{padding:7px 10px;font-size:10.5px}
+  }
+  @media (max-width:640px){
+    .brand{top:12px}
+    .brand .kick{letter-spacing:.3em}
+    .pills{left:14px;right:auto;top:68px;gap:5px}
+    .pill{padding:6px 8px;font-size:10px}
+    .chapter{top:108px}
   }
   body.reduce .card,body.reduce .toast{transition:none}
 </style>
